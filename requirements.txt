@@ -1,0 +1,4 @@
+-r requirements-core.txt
+langchain>=1,<2
+crewai>=1,<2
+sentence-transformers>=4,<6

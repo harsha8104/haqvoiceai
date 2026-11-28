@@ -1,0 +1,7 @@
+EXAMPLE PAYSLIP — DEMO DATA
+Pay period: November 2026
+Gross salary: INR 18,000
+Uniform deduction: INR 500
+Net pay: INR 17,500
+Working hours: 8 hours per shift
+Submit any pay query by 10 December 2026.
